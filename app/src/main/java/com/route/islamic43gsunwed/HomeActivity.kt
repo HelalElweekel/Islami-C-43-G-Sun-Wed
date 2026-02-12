@@ -47,7 +47,9 @@ class HomeActivity : AppCompatActivity() {
     private fun pushFragment(fragment: Fragment) {
         supportFragmentManager.beginTransaction()
             .replace(binding.islamiFragmentContainer.id, fragment)
+            .addToBackStack(null)
             .commit()
+
     }
 
 }
